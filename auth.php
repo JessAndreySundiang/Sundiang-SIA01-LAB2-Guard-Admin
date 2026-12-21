@@ -28,7 +28,7 @@ function create_admin(PDO $pdo, string $email, string $password): int
             gmdate('Y-m-d H:i:s'),
         ]);
     } catch (PDOException $exception) {
-        if ($exception->getCode() === '23000') {
+        if (in_array((string) $exception->getCode(), ['23000', '23505'], true)) {
             throw new DomainException('That address is already registered. Try logging in or resetting the password.');
         }
         throw $exception;

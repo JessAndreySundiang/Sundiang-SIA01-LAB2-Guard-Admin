@@ -1,0 +1,6 @@
+.git
+.vercel
+.env*
+docs/
+README.md
+tests/
