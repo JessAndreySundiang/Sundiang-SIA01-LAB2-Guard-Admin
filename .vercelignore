@@ -5,3 +5,5 @@
 docs/
 README.md
 tests/
+.dockerignore
+.vercelignore
